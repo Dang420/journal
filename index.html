@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body><div class="container">
+  <header>
+    <h1>Vibe Compass</h1>
+    <p>Honoring where you are right now.</p>
+  </header>
+
+  <div class="card-grid">
+    <div class="card happy" onclick="findPlaces('happy')">
+      <div class="icon">☀️</div>
+      <h2>I want to feel better</h2>
+      <p>Find light, nature, and energy to lift your spirits.</p>
+      <button class="btn">Find a Spark</button>
+    </div>
+
+    <div class="card sad" onclick="findPlaces('sad')">
+      <div class="icon">🌙</div>
+      <h2>I want to stay here</h2>
+      <p>Find quiet, reflective spaces to sit with your thoughts.</p>
+      <button class="btn">Find Sanctuary</button>
+    </div>
+  </div>
+
+  <div class="journal-section">
+    <h3>Release Your Thoughts</h3>
+    <textarea id="journalInput" placeholder="Write what's on your mind... it stays here, just for you."></textarea>
+    <div class="journal-actions">
+      <button onclick="saveNote()" class="btn save-btn">Save Note</button>
+      <button onclick="clearNote()" class="btn clear-btn">Clear All</button>
+    </div>
+    <div id="statusMessage"></div>
+  </div>
+
+  <footer>
+    <button class="info-trigger" onclick="toggleModal()">
+      About &amp; Privacy
+    </button>
+    <p style="margin-top: 10px">
+      Your location is used only to find nearby peace.
+    </p>
+  </footer>
+
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="toggleModal()">×</span>
+      <h2>Your Sanctuary</h2>
+      <p>
+        This tool was created to give you a space to breathe. Whether you need a
+        spark of joy or a quiet place to reflect, we help you find the right
+        environment.
+      </p>
+      <hr>
+      <h3>Privacy First</h3>
+      <p>
+        Your journal entries are saved using <strong>Local Storage</strong>.
+        This means the data never leaves your device and is never sent to a
+        server.
+      </p>
+      <p style="font-size: 0.8rem; color: #94a3b8">Built with care.</p>
+    </div>
+  </div>
+</div>
+<script src="./script.js"></script></body></html>
